@@ -2,6 +2,8 @@ package com.example.interview_preparation;
 
 import lombok.Getter;
 
+import java.time.LocalDate;
+
 @Getter
 public class Employee {
 
@@ -19,6 +21,9 @@ public class Employee {
         this.id = id;
         this.name = name;
         this.salary = salary;
+    }
+
+    public Employee(String anuj, int i, LocalDate of, String auraiya) {
     }
 
     public void setId(Long id) {

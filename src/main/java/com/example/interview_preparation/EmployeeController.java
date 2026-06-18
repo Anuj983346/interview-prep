@@ -14,11 +14,11 @@ public class EmployeeController {
         this.employeeService = employeeService;
     }
 
-    @GetMapping("/employee")
-    public String createEmployee() {
-
-        employeeService.createEmployee();
-
-        return "Employee Created";
-    }
+//    @GetMapping("/employee")
+//    public String createEmployee() {
+//
+//        employeeService.createEmployee();
+//
+//        return "Employee Created";
+//    }
 }
